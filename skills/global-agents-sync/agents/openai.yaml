@@ -1,0 +1,7 @@
+interface:
+  display_name: "Global AGENTS Sync"
+  short_description: "Sync shared global rules into repo AGENTS.md"
+  default_prompt: "Use $global-agents-sync to load my shared instruction file and sync it into this repository's AGENTS.md."
+
+policy:
+  allow_implicit_invocation: true
