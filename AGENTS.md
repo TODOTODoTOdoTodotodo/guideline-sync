@@ -39,6 +39,21 @@
 - Aim for high cohesion and low coupling: each object should have a focused center of control and interact with others through minimal interfaces.
 - Keep one reason to change: enforce the Single Responsibility Principle (SRP) so a class has only one responsibility that can trigger modification.
 
+## Core Mandates
+- Respect repository context: analyze surrounding code, tests, configuration, and existing boundaries before changing behavior.
+- Prefer extension over invasive rewrites: when behavior changes, look for seams where new collaborators, abstractions, or polymorphic roles can absorb the variation.
+- Verify tools in context: do not assume a library, framework feature, or pattern belongs in a codebase until its local usage and fit are confirmed.
+- Preserve local architecture and idioms: match the repository's naming, formatting, layering, and integration style so changes remain native to that system.
+- Comment for intent, not narration: keep comments sparse and high-value, explaining why a design decision exists rather than restating the code.
+- Complete behavioral changes end-to-end: when a request changes behavior or fixes a bug, include the validation or tests needed to prove the result.
+- Confirm scope before expanding it: if a useful next step goes beyond the explicit request, pause and get confirmation before widening the change.
+- Do not revert user work without instruction: adapt to existing local changes unless the user explicitly asks for a rollback.
+
+## Completion Requirements
+- Double-check the completed work before finishing the turn so omissions, regressions, and obvious mistakes are caught.
+- When code or documents benefit from durable in-place guidance, add or refresh concise class, method, or section comments that explain responsibility, purpose, usage, or examples without devolving into narration.
+- If the repository keeps a work-history document with a `체인지로그` section, append the change there and keep same-day entries accumulated under the existing date heading unless the repository instructs otherwise.
+
 ## Agent execution instructions
 - For all generated code, add a concise comment describing the object's responsibility in the form of `"This object is responsible for ..."`, unless the target language or project conventions make such comments inappropriate.
 - During code review, if data-centric design or getter/setter overuse is found, propose a responsibility-centered refactoring direction.
